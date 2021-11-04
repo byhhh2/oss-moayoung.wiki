@@ -1,1 +1,123 @@
-Welcome to the oss-moayoung wiki!
+# 📂 Moayoung Wiki
+
+### 01 소개
+
+<br>
+
+> 모두를 아우르는 영상 통화 플랫폼, **모아영**
+
+<br>
+
+모아영은 시 · 청각 장애 유무에 관계없이 누구나 편리하게 이용할 수 있는 웹 기반 서비스입니다.  
+모아영의 사용자는 별도의 소프트웨어 설치 과정 없이 웹사이트 접속만으로 영상 통화에 참여할 수 있으며, 다양한 편의 기능을 통해 시 · 청각 및 기능적 불편함을 해소할 수 있습니다.
+
+<br>
+
+---
+
+<br>
+
+### 02 기능
+
+<br>
+
+- 모아영의 사용자는 영상 통화를 하면서 시각적 편의 기능인 얼굴 벗어남 감지, 고 대비, 단축키 음성 안내와 청각적 편의 기능인 발화자 입 확대, 자동 자막, 참여자 음성 알림 등을 사용할 수 있습니다.
+- 장애인 사용자는 별도의 도움 없이 혼자서도 서비스를 편리하게 이용할 수 있고, 비장애인 사용자는 현존하는 서비스의 부족한 점을 보완하여 더욱 편리한 서비스를 이용할 수 있습니다. 모아영은 비대면 활동으로 인한 장애인과 비장애인의 격차를 해소합니다.
+
+<br>
+
+> [👥 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/)
+>
+> [📢 <span style="color:gray">_단축키_</span>](https://github.com/)
+>
+> [🔉 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/)
+>
+> [👄 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/)
+>
+> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/)
+>
+> [📥 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/)
+>
+> [💬 <span style="color:gray">_채팅_</span>](https://github.com/)
+>
+> [💻 <span style="color:gray">_화면 공유_</span>](https://github.com/)
+
+<br>
+
+---
+
+<br>
+
+### 03 사용자 매뉴얼
+
+<br>
+
+- 모아영 서비스 사용법이 궁금하다면 아래의 문서를 참고할 수 있습니다.
+
+<br>
+
+> [<span style="color:gray">1️⃣ 개설자로 통화방 생성하기</span>](https://github.com/)
+>
+> [<span style="color:gray">2️⃣ 참여자로 통화방 입장하기</span>](https://github.com/)
+>
+> [<span style="color:gray">3️⃣ 대기방 활용하기</span>](https://github.com/)
+>
+> [<span style="color:gray">4️⃣-1️⃣ 영상통화 이용하기</span>](https://github.com/)
+>
+> [<span style="color:gray">4️⃣-2️⃣ 영상통화 활용하기</span>](https://github.com/)
+
+<br>
+
+---
+
+<br>
+
+### 04 개발자 매뉴얼
+
+<br>
+
+- 모아영 프로젝트의 주요 기능에 도움을 주고 싶은 개발자는 아래의 문서를 참고할 수 있습니다.
+
+<br>
+
+> [📃 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/)
+>
+> [📃 <span style="color:gray">_단축키_</span>](https://github.com/)
+>
+> [📃 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/)
+>
+> [📃 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/)
+>
+> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/)
+>
+> [📃 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/)
+
+<br>
+
+---
+
+<br>
+
+### 05 모아영 프로젝트에 참여하기
+
+<br>
+
+- <a href="">contributing</a>
+- <a href="">commit/pr rule</a>
+
+<br>
+
+---
+
+<br>
+
+### 06 Contributor
+
+<br>
+
+|            |                                                        Github                                                         |        Contact        |
+| :--------: | :-------------------------------------------------------------------------------------------------------------------: | :-------------------: |
+| @daaaayeah | [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/daaaayeah) |   508yeah@gmail.com   |
+|  @byhhh2   |  [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/byhhh2)   | rlaalsdl111@gmail.com |
+| @sally2596 | [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/sally2596) |  sally2596@gmail.com  |
+|  @kxxxda   |  [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/kxxxda)   |   rpekgus@gmail.com   |
