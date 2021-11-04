@@ -28,7 +28,7 @@
 
 > [👥 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/)
 >
-> [📢 <span style="color:gray">_단축키_</span>](https://github.com/)
+> [📢 <span style="color:gray">_단축키_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%8B%A8%EC%B6%95%ED%82%A4)
 >
 > [🔉 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/)
 >
