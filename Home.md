@@ -34,7 +34,7 @@
 >
 > [👄 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%B0%9C%ED%99%94%EC%9E%90-%EC%9E%85-%ED%99%95%EB%8C%80)
 >
-> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/)
+> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%EC%83%9D%EC%84%B1)
 >
 > [📥 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/)
 >
