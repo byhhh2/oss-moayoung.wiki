@@ -40,7 +40,7 @@
 >
 > [💬 <span style="color:gray">_채팅_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%B1%84%ED%8C%85)
 >
-> [💻 <span style="color:gray">_화면 공유_</span>](https://github.com/)
+> [💻 <span style="color:gray">_화면 공유_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%ED%99%94%EB%A9%B4-%EA%B3%B5%EC%9C%A0)
 
 <br>
 
