@@ -56,15 +56,15 @@
 
 <br>
 
-> [<span style="color:gray">1️⃣ 개설자로 통화방 생성하기</span>](https://github.com/)
+> [<span style="color:gray">1️⃣ 개설자로 통화방 생성하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-1%EF%B8%8F%E2%83%A3)
 >
-> [<span style="color:gray">2️⃣ 참여자로 통화방 입장하기</span>](https://github.com/)
+> [<span style="color:gray">2️⃣ 참여자로 통화방 입장하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-2%EF%B8%8F%E2%83%A3)
 >
-> [<span style="color:gray">3️⃣ 대기방 활용하기</span>](https://github.com/)
+> [<span style="color:gray">3️⃣ 대기방 활용하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-3%EF%B8%8F%E2%83%A3)
 >
-> [<span style="color:gray">4️⃣-1️⃣ 영상통화 이용하기</span>](https://github.com/)
+> [<span style="color:gray">4️⃣-1️⃣ 영상통화 이용하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-4%EF%B8%8F%E2%83%A3-1%EF%B8%8F%E2%83%A3)
 >
-> [<span style="color:gray">4️⃣-2️⃣ 영상통화 활용하기</span>](https://github.com/)
+> [<span style="color:gray">4️⃣-2️⃣ 영상통화 활용하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-4%EF%B8%8F%E2%83%A3-1%EF%B8%8F%E2%83%A3)
 
 <br>
 
