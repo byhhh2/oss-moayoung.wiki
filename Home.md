@@ -38,7 +38,7 @@
 >
 > [📥 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%9E%90%EB%A7%89-%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
 >
-> [💬 <span style="color:gray">_채팅_</span>](https://github.com/)
+> [💬 <span style="color:gray">_채팅_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%B1%84%ED%8C%85)
 >
 > [💻 <span style="color:gray">_화면 공유_</span>](https://github.com/)
 
