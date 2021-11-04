@@ -80,17 +80,17 @@
 
 <br>
 
-> [📃 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/)
+> [📃 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%96%BC%EA%B5%B4-%EB%B2%97%EC%96%B4%EB%82%A8-%EA%B0%90%EC%A7%80)
 >
-> [📃 <span style="color:gray">_단축키_</span>](https://github.com/)
+> [📃 <span style="color:gray">_단축키_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A8%EC%B6%95%ED%82%A4)
 >
-> [📃 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/)
+> [📃 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%B0%B8%EC%97%AC%EC%9E%90-%EC%9D%8C%EC%84%B1-%EC%95%88%EB%82%B4)
 >
-> [📃 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/)
+> [📃 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%B0%9C%ED%99%94%EC%9E%90-%EC%9E%85-%ED%99%95%EB%8C%80)
 >
-> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/)
+> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%EC%83%9D%EC%84%B1)
 >
-> [📃 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/)
+> [📃 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%9E%90%EB%A7%89-%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
 
 <br>
 
